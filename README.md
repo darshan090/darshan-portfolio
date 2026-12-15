@@ -1,165 +1,75 @@
-# Darshan Jariwala — Personal Portfolio & WMS Case Study
+# Darshan Jariwala
 
-A production-grade, dark-themed personal portfolio web application built for **Darshan Jariwala** (Software Developer & First-Year MCA Student at Veer Narmad South Gujarat University - VNSGU).
+**Software Developer · First-Year MCA Student at VNSGU**  
+📍 Surat, Gujarat, India · 🌐 [Live Portfolio](https://darshan-portfolio-dev.vercel.app/)
 
-Designed specifically for job applications and software engineering opportunities, this portfolio communicates practical industry experience—most notably full-stack development work on an enterprise **Warehouse Management System (WMS)** at **Digital Dreams Infotech**.
-
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![React](https://img.shields.io/badge/React-18-cyan.svg)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue.svg)
-![Vite](https://img.shields.io/badge/Vite-6.0-purple.svg)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-v4-06B6D4.svg)
+I am a Software Developer and first-year Master of Computer Applications (MCA) student at **Veer Narmad South Gujarat University (VNSGU)**. I focus on building practical, production-oriented full-stack web applications, backend APIs, and clean relational database architectures for real-world business problems.
 
 ---
 
-## 🌟 Key Features
+## 👋 About Me
 
-### 1. **Dark Visual System & Editorial Aesthetics**
-- Engineered with a deep charcoal background palette (`#07090e`, `#0d111a`, `#111622`), off-white typography (`#F8FAFC`), and a restrained emerald/teal accent system (`#10b981`).
-- Strictly avoids generic AI clichés (no glowing blobs, neon cyberpunk styling, cartoon vectors, or fake metrics).
-
-### 2. **Interactive System Architecture Visualization**
-- Features a live client-server data pipeline graphic (`SystemArchitectureVisual.tsx`) simulating data packet flow between the **React + TS Client**, **FastAPI Backend Services**, and **PostgreSQL Database Engine**.
-- Interactive node inspection cards detail state management, UOM conversion logic, and database schemas.
-
-### 3. **Featured WMS Case Study Deep-Dive**
-- Large hero case study card detailing the **Warehouse Management System (WMS)** built at Digital Dreams Infotech.
-- Comprehensive interactive modal structured into 9 core sections:
-  1. **Overview & Scope**
-  2. **Problem Statement** (Legacy operational friction & manual inventory discrepancies)
-  3. **Engineered Solution** (Deterministic task automation)
-  4. **Architecture Diagram** (React Client → REST APIs → FastAPI Microservice → PostgreSQL)
-  5. **Core WMS Modules** (Inbound: ASN, GRN, Inspection, Directed Putaway; Outbound & Storage: Inventory, Replenishment, Pick lists, Packing)
-  6. **6 Operator Roles & Workflows** (Admin, GRN Manager, Inspection Worker, Putaway Worker, Picker, Packer)
-  7. **Technical Challenges** (UOM unit conversions, optimistic UI updates vs database transaction locks)
-  8. **Exact Engineering Deliverables & Contributions**
-  9. **Production Outcome**
-
-### 4. **ATS Arial Resume Modal & PDF Print Support**
-- Interactive online resume viewer formatted in the exact single-column **ATS resume template** in **Arial font**.
-- Integrated `@media print` stylesheet so clicking **"Print / Download PDF"** prints a clean, single-page white resume document without browser clutter.
-
-### 5. **Categorized Stack & Engineering Pillars**
-- Categorized technical capabilities (Frontend, Backend, Database, Engineering Tools).
-- 4 Core Engineering Pillars (Full-Stack Applications, Backend Services, Business Software, Problem Solving & Debugging).
-- Clean Academic section highlighting ongoing **MCA studies at VNSGU** and completed **BCA**.
-
-### 6. **Direct Contact Integration**
-- Minimal contact form with input validation and submission feedback.
-- One-click "Copy Email" action button with toast notification feedback.
+- **Experience-driven**: Beyond academic coursework, I work on real enterprise software—most notably a multi-role **Warehouse Management System (WMS)** at **Digital Dreams Infotech**.
+- **Full-stack focus**: Comfortable taking a feature from typed React + TypeScript interfaces through FastAPI/Node.js REST services down to normalized PostgreSQL schemas.
+- **Engineering mindset**: I prioritize modular API contracts, data integrity (UOM conversions, concurrent inventory state updates, RBAC), and clean operational workflows.
 
 ---
 
-## 🛠 Tech Stack
+## 💼 Experience
 
-- **Frontend**: React 18, TypeScript, Vite
-- **Styling**: Tailwind CSS v4, Custom CSS Variables
-- **Icons**: Lucide React (`lucide-react`) & Custom SVG Icons
-- **Fonts**: Inter (Body/UI) & JetBrains Mono (Code/Nodes) & Arial (ATS Resume)
-- **State & Data**: Structured TypeScript interfaces & data controllers (`src/data/portfolioData.ts`)
+### Software Developer / WMS Developer — Digital Dreams Infotech
+*Surat, India · 2024 – Present*
 
----
+Engineered full-stack features and API endpoints for a production-grade **Warehouse Management System (WMS)** covering inbound, storage, and outbound operations:
 
-## 📁 Repository Structure
-
-```
-portfolio/
-├── index.html                           # SEO meta tags, title, Open Graph metadata, fonts
-├── package.json                         # Dependencies & scripts
-├── vite.config.ts                       # Vite configuration with @tailwindcss/vite
-├── src/
-│   ├── main.tsx                         # React root entry point
-│   ├── App.tsx                          # App container & modal state management
-│   ├── index.css                        # Design system tokens, print stylesheet, grid patterns
-│   ├── data/
-│   │   └── portfolioData.ts             # Structured content for bio, experience, WMS, skills, certs
-│   ├── types/
-│   │   └── index.ts                     # TypeScript definitions for projects, modules, roles
-│   ├── components/
-│   │   ├── Navbar.tsx                   # Sticky responsive header with mobile drawer
-│   │   ├── Footer.tsx                   # Clean footer with quick links & copyright
-│   │   ├── SystemArchitectureVisual.tsx # Interactive Hero architecture data-flow graphic
-│   │   ├── CaseStudyModal.tsx           # 9-section WMS deep-dive case study modal
-│   │   ├── ResumeViewerModal.tsx        # ATS Arial Resume previewer & PDF print renderer
-│   │   ├── SocialIcons.tsx              # Clean SVG icons for GitHub and LinkedIn
-│   │   └── ToastNotification.tsx        # Toast feedback component
-│   └── sections/
-│       ├── HeroSection.tsx              # Hero headline, tech pills, CTAs, architecture diagram
-│       ├── AboutSection.tsx             # Professional intro & VNSGU MCA background
-│       ├── ExperienceSection.tsx        # Digital Dreams Infotech WMS developer history
-│       ├── ProjectsSection.tsx          # Featured WMS hero card & secondary projects grid
-│       ├── SkillsSection.tsx            # Categorized tech stack grid
-│       ├── EngineeringFocusSection.tsx  # 4 core engineering focus pillars
-│       ├── EducationSection.tsx         # VNSGU MCA & BCA details + Google UX Cert
-│       └── ContactSection.tsx           # Contact form, direct links, and copy email action
-```
+- Built responsive React + TypeScript interfaces for warehouse operators, managers, and floor staff.
+- Designed and integrated RESTful APIs with **FastAPI** and optimized relational **PostgreSQL** models for real-time inventory tracking.
+- Implemented **Inbound** (ASN, GRN, quality inspection, directed putaway) and **Outbound & Storage** (inventory control, replenishment, sales orders, picking, packing) workflows.
+- Handled spatial management (trolley routing, rack/bin allocation, zone assignment), strict **Unit of Measure (UOM)** conversions, and **RBAC** across 6 operational roles (Admin, GRN Manager, Inspection Worker, Putaway Worker, Picker, Packer).
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Featured Projects
 
-### Prerequisites
+### 1. Warehouse Management System (WMS)
+*React · TypeScript · FastAPI · PostgreSQL · Tailwind CSS · REST API*
 
-Ensure you have the following installed on your machine:
-- **Node.js** `>= 18.0.0`
-- **npm** `>= 9.0.0`
+A full-stack, multi-role logistics platform that replaces manual warehouse tracking with deterministic digital workflows across 8 core modules: **ASN**, **GRN**, **Inspection & QC**, **Directed Putaway**, **Inventory & Storage Control**, **Stock Replenishment**, **Sales Order & Picking**, and **Packing & Dispatch**.
 
-### Installation
+### 2. FastAPI REST Microservice & Auth Gateway
+*FastAPI · Python · PostgreSQL · JWT · Docker*
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/darshan090/portfolio.git
-   cd portfolio
-   ```
+An asynchronous backend authentication and routing template featuring Pydantic validation, role-based JWT authorization scopes, non-blocking `asyncpg` database queries, and connection pool management.
 
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
+### 3. Real-Time System Metrics & API Gateway
+*React · TypeScript · Node.js · Express · Tailwind CSS · Chart.js*
 
-3. **Start the local development server**:
-   ```bash
-   npm run dev
-   ```
-   Open your browser and navigate to `http://localhost:5173`.
-
-4. **Build for production**:
-   ```bash
-   npm run build
-   ```
-   The production-ready static assets will be compiled into the `dist/` directory.
-
-5. **Preview the production build**:
-   ```bash
-   npm run preview
-   ```
+A developer dashboard for monitoring microservice status, API latencies, error frequencies, and uptime over WebSocket streams.
 
 ---
 
-## ✏️ Customization & Updating Content
+## 🛠️ Tech Stack
 
-All portfolio content is data-driven and stored in [`src/data/portfolioData.ts`](file:///c:/Users/darsh/OneDrive/Desktop/portfolio/src/data/portfolioData.ts):
-
-- **Hero & Contact**: Update `HERO_DATA` (Name, headline, email, LinkedIn/GitHub links).
-- **Work Experience**: Update `EXPERIENCE_DATA` array (Role, company, location, achievements).
-- **WMS Project**: Update `FEATURED_WMS_PROJECT` (Overview, modules, user roles, contributions).
-- **Skills**: Edit `SKILL_CATEGORIES` (Frontend, Backend, Database, Tools).
-- **Education & Certifications**: Edit `EDUCATION_DATA` and `CERTIFICATIONS_DATA`.
-
----
-
-## 📄 License
-
-This project is open-source under the [MIT License](LICENSE).
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | React, TypeScript, JavaScript (ES6+), Tailwind CSS, Vite, HTML5 / CSS3 |
+| **Backend** | FastAPI, Django, Node.js, Express, Python, RESTful APIs |
+| **Database** | PostgreSQL, MySQL, MongoDB, SQLite, SQL Query Optimization |
+| **Tools** | Git, GitHub, Postman, PGAdmin, Figma |
 
 ---
 
-## 👤 Author
+## 🎓 Education & Certification
 
-**Darshan Jariwala**
-- **Role**: Software Developer · WMS Developer
-- **Education**: Master of Computer Applications (MCA) — 1st Year at Veer Narmad South Gujarat University (VNSGU)
-- **Location**: Surat, Gujarat, India
+- **Master of Computer Applications (MCA)** — Veer Narmad South Gujarat University (VNSGU) · *2026 – Present (First Year)*
+- **Bachelor of Computer Applications (BCA)** — Veer Narmad South Gujarat University (VNSGU) · *2023 – 2026 (Completed)*
+- **Google UX Design Professional Certificate** — Google · *November 2024*
+
+---
+
+## 📬 Connect With Me
+
+- **Portfolio**: [darshan-portfolio-dev.vercel.app](https://darshan-portfolio-dev.vercel.app/)
 - **Email**: [darshanjariwala090@gmail.com](mailto:darshanjariwala090@gmail.com)
 - **LinkedIn**: [linkedin.com/in/darshan-jariwala-901541317](https://www.linkedin.com/in/darshan-jariwala-901541317)
 - **GitHub**: [github.com/darshan090](https://github.com/darshan090)
