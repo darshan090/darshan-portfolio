@@ -109,7 +109,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume, on
                     <GithubIcon className="w-5 h-5 text-slate-300 group-hover:text-emerald-400 transition-colors" />
                     <div>
                       <h4 className="text-xs font-bold text-white">GitHub Profile</h4>
-                      <span className="text-[11px] font-mono text-slate-400">@darshanjariwala</span>
+                      <span className="text-[11px] font-mono text-slate-400">@darshan090</span>
                     </div>
                   </div>
                 </a>

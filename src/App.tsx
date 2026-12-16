@@ -47,7 +47,7 @@ export function App() {
       <Navbar onOpenResume={() => setIsResumeOpen(true)} />
 
       {/* Main Page Content */}
-      <main className={`transition-opacity duration-500 ${isInitialLoading ? 'opacity-0' : 'opacity-100'}`}>
+      <main>
         <HeroSection 
           onOpenResume={() => setIsResumeOpen(true)} 
           onOpenCaseStudy={handleTriggerCaseStudy} 
